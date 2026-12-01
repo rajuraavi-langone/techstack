@@ -11,7 +11,11 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, EmailStr, Field
 
-DATA_DIR = Path(__file__).parent / "data"
+DATA_DIR = (
+    Path("/tmp/stacksoul-data")
+    if os.getenv("VERCEL")
+    else Path(__file__).parent / "data"
+)
 DATA_FILE = DATA_DIR / "submissions.json"
 
 app = FastAPI(
