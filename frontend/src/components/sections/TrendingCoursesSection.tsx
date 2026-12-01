@@ -69,7 +69,6 @@ export function TrendingCoursesSection({
       className="relative py-20 bg-gradient-to-r from-[#0B1220] via-[#112445] to-[#0E595B] text-white overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Centered Header (10000 Coders Style) */}
         <div className="text-center max-w-3xl mx-auto mb-12">
           <span className="inline-block text-xs font-bold uppercase tracking-widest text-sky-300 mb-2">
             Trending Course
@@ -174,7 +173,6 @@ export function TrendingCoursesSection({
                     </div>
                   </div>
 
-                  {/* Two Full-Width Stacked Buttons (10000 Coders Style) */}
                   <div className="px-5 pb-5 pt-1 space-y-2.5">
                     <Link
                       to={`/courses/${course.slug}`}

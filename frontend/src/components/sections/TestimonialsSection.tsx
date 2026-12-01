@@ -153,7 +153,6 @@ export function TestimonialsSection({ onOpenReview }: TestimonialsSectionProps) 
           </button>
         </div>
 
-        {/* Preserved Student Review CTA Banner */}
         <div className="mt-14 rounded-3xl bg-gradient-to-r from-[#0B1220] via-[#14233D] to-[#1D3557] text-white p-8 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xl border border-blue-500/20">
           <div className="max-w-2xl">
             <h3 className="font-display text-2xl sm:text-3xl font-extrabold">

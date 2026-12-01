@@ -132,7 +132,6 @@ export function LearningJourneySection({
 
   return (
     <section className="relative py-20 bg-[#F7F9FC] border-y border-slate-200/80 overflow-hidden">
-      {/* Subtle woven/grid background texture matching reference */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 opacity-60 bg-[linear-gradient(to_right,rgba(148,163,184,0.12)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.12)_1px,transparent_1px)] bg-[size:28px_28px]"

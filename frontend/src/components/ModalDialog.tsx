@@ -9,12 +9,6 @@ interface ModalDialogProps {
   children: ReactNode;
 }
 
-/**
- * Accessible native <dialog> modal following Modern Web Guidance:
- * - Uses showModal() for top-layer rendering, Esc handling, and inert background
- * - Supports light-dismiss on backdrop click without blocking text selection drags
- * - Omits redundant role="dialog" and aria-modal="true"
- */
 export function ModalDialog({
   open,
   onClose,

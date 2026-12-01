@@ -342,7 +342,6 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
               </div>
             </div>
 
-            {/* Preserved Original Trust Statements */}
             <ul className="pt-3 grid grid-cols-1 sm:grid-cols-3 gap-3 border-t border-white/10">
               {BRAND.trustIndicators.map((item) => (
                 <li
@@ -359,7 +358,7 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
             </ul>
           </div>
 
-          {/* Right Column: Bootcamp-Style Quick Callback Card */}
+          {/* Quick Callback Form */}
           <div className="lg:col-span-5">
             <div className="rounded-3xl bg-white text-[#172033] p-6 sm:p-7 shadow-2xl border border-blue-100 relative">
               <div className="flex items-center justify-between gap-3 mb-4 pb-4 border-b border-slate-100">
