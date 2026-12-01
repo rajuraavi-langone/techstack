@@ -6,13 +6,9 @@ __pycache__/
 
 # Build outputs
 frontend/dist/
-frontend/.vite/
 
-# Local runtime data
+# Local runtime data & env
 backend/data/
-
-# OS & Editor files
-.DS_Store
-*.log
 .env
 .env.local
+.DS_Store
